@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: bankapp
+spec:
+  containers:
+  - name: bankapp
+    image: sprintboot-bankapp
+    ports:
+    - containerPort: 8080
+
